@@ -1,0 +1,57 @@
+
+====================================================================
+TRADE OPENED | Ticket: #2028711596 | BUY 0.01 GOLD
+  Time          : 2026-12-15 17:15:59
+  Entry Price   : 3697.7
+  SL / TP       : SL = 3693.3 | TP = 3703.2
+  Confirmations : BUY (4/5, TrendBUY, M15:0, 4H:-1, News:NORMAL): M1 Swing Break UP + Double Bottom, Strong M1 Bull Close, TP->TrendTP+5.5 [NORMAL (0/0) -> Lot 0.01]
+  Status        : OPEN
+  ------------------------------------------------------------------
+  TRADE CLOSED  | PositionID: 2028711596 | CloseTicket: #2028744266 | Symbol: GOLD
+  Closed Time   : 2026-12-15 19:58:42
+  Price Move    : 3697.77 -> 3703.29 (+5.52)
+  Dollar P/L    : +$5.52
+  Result        : PROFIT
+====================================================================
+====================================================================
+TRADE OPENED | Ticket: #2028745201 | BUY 0.01 GOLD
+  Time          : 2026-12-15 17:59:00
+  Entry Price   : 3703.9
+  SL / TP       : SL = 3699.5 | TP = 3709.4
+  Confirmations : BUY (5/5, TrendBUY, M15:1, 4H:-1, News:NORMAL): M1 Swing Break UP + Ascending Channel (13T, Strong M1 Bull Close, TP->TrendTP+5.5 [NORMAL (0/0) -> Lot 0.01]
+  Status        : OPEN
+  ------------------------------------------------------------------
+  TRADE CLOSED  | PositionID: 2028745201 | CloseTicket: #2028753281 | Symbol: GOLD
+  Closed Time   : 2026-12-15 20:02:00
+  Price Move    : 3703.83 -> 3709.42 (+5.59)
+  Dollar P/L    : +$5.59
+  Result        : PROFIT
+====================================================================
+====================================================================
+TRADE OPENED | Ticket: #2028762250 | BUY 0.01 GOLD
+  Time          : 2026-12-15 18:08:01
+  Entry Price   : 3706.79
+  SL / TP       : SL = 3702.39 | TP = 3712.29
+  Confirmations : BUY (5/5, TrendBUY, M15:1, 4H:-1, News:NORMAL): Ascending Channel (13T, Strong M1 Bull Close, TP->TrendTP+5.5 [NORMAL (0/0) -> Lot 0.01]
+  Status        : OPEN
+  ------------------------------------------------------------------
+  TRADE CLOSED  | PositionID: 2028762250 | CloseTicket: #2028789264 | Symbol: GOLD
+  Closed Time   : 2026-12-15 20:30:05
+  Price Move    : 3706.82 -> 3702.35 (-4.47)
+  Dollar P/L    : -$4.47
+  Result        : LOSS
+====================================================================
+====================================================================
+TRADE OPENED | Ticket: #2028797280 | BUY 0.01 GOLD
+  Time          : 2026-12-15 18:34:00
+  Entry Price   : 3706.88
+  SL / TP       : SL = 3702.48 | TP = 3712.38
+  Confirmations : BUY (4/5, TrendBUY, M15:1, 4H:-1, News:NORMAL): Bullish Pennant (7T, Strong M1 Bull Close, TP->TrendTP+5.5 [NORMAL (0/0) -> Lot 0.01]
+  Status        : OPEN
+  ------------------------------------------------------------------
+  TRADE CLOSED  | PositionID: 2028797280 | CloseTicket: #2028818241 | Symbol: GOLD
+  Closed Time   : 2026-12-15 20:46:49
+  Price Move    : 3706.92 -> 3712.35 (+5.43)
+  Dollar P/L    : +$5.43
+  Result        : PROFIT
+====================================================================
